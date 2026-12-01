@@ -93,5 +93,7 @@ httpd.serve_forever()
 
 ![alt text](<EX 1.2.png>)
 
+![alt text](<web 1.3-1.png>)
+
 # RESULT:
 The program for implementing simple webserver is executed successfully.
